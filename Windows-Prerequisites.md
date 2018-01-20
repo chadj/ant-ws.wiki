@@ -8,7 +8,7 @@ The device driver for your ANT+ usb stick needs to be updated to be compatible w
 1. Click either the "Replace Driver" or "Downgrade Driver" button to complete the installation.
 
 ## Uninstall
-To reinstall the original ANT+ usb drivers follow these steps
+To reinstall the original ANT+ usb drivers and restore full functionality in other software follow these steps:
 1. Open the Device Manager
 1. Expand the "libusb-win32 devices" option.                              
 ![zadig2](https://s3-us-west-2.amazonaws.com/chadj-public/zadig2.png)
