@@ -1,4 +1,4 @@
-The device driver for your ANT+ usb stick needs to be updated to be compatible with the Node [usb](https://github.com/tessel/node-usb) and [ant-plus](https://github.com/Loghorn/ant-plus) modules.  This updated driver is partially backwards compatible and will break some functionality in existing applications such as [Zwift](https://zwift.com/) (calibrating ANT+ FE-C devices becomes unavailable).
+The device driver for your ANT+ usb stick needs to be updated to be compatible with the Node [usb](https://github.com/tessel/node-usb) and [ant-plus](https://github.com/Loghorn/ant-plus) modules.  This updated driver is partially backwards compatible and will break some functionality in existing applications such as [Zwift](https://zwift.com/) (calibrating ANT+ FE-C devices becomes unavailable for example).
 
 ## Install
 1. Download and run [Zadig](http://zadig.akeo.ie/)
