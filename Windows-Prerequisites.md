@@ -4,7 +4,7 @@ The device driver for your ANT+ usb stick needs to be updated to be compatible w
 1. Download and run [Zadig](http://zadig.akeo.ie/)
 1. With Zadig open select Options -> List All Devices
 1. In the device drop down select your ANT+ usb stick device
-1. Toggle the driver selector to "libusb-win32".  Selecting "libusb-win32" is very important to retain partial compatibility with other applications. ![zadig1](https://s3-us-west-2.amazonaws.com/chadj-public/zadig1.png)
+1. Toggle the driver selector to "libusb-win32".  Selecting "libusb-win32" is very important to retain partial compatibility with other applications. ![zadig1](https://s3-us-west-2.amazonaws.com/chadj-public/zadig1.png?new=true)
 1. Click either the "Replace Driver", "Downgrade Driver" or "Reinstall Driver" button to complete the installation.
 
 ## Uninstall
